@@ -4,9 +4,9 @@ A deep learning web application (MobileNetV2 + Grad-CAM) for detecting plant lea
 
 ## 🚀 Live App
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://plant--disease.streamlit.app/)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://diseasefinder.streamlit.app/)
 
-👉 **Try it live:** https://plant--disease.streamlit.app/
+👉 **Try it live:** https://diseasefinder.streamlit.app/
 
 ## 📂 Project Structure
 
