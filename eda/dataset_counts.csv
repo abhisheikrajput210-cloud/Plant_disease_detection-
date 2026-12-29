@@ -1,0 +1,46 @@
+split,class_name,label,crop,status,count
+train,Pepper__bell___Bacterial_spot,Pepper Bacterial spot,Pepper,Diseased,697
+train,Pepper__bell___healthy,Pepper healthy,Pepper,Healthy,1034
+train,Potato___Early_blight,Potato Early blight,Potato,Diseased,700
+train,Potato___healthy,Potato healthy,Potato,Healthy,106
+train,Potato___Late_blight,Potato Late blight,Potato,Diseased,700
+train,Tomato__Target_Spot,Tomato Target Spot,Tomato,Diseased,982
+train,Tomato__Tomato_mosaic_virus,Tomato Mosaic Virus,Tomato,Diseased,261
+train,Tomato__Tomato_YellowLeaf__Curl_Virus,Tomato YellowLeaf Curl,Tomato,Diseased,2245
+train,Tomato_Bacterial_spot,Tomato Bacterial spot,Tomato,Diseased,1488
+train,Tomato_Early_blight,Tomato Early blight,Tomato,Diseased,700
+train,Tomato_healthy,Tomato healthy,Tomato,Healthy,1113
+train,Tomato_Late_blight,Tomato Late blight,Tomato,Diseased,1336
+train,Tomato_Leaf_Mold,Tomato Leaf Mold,Tomato,Diseased,666
+train,Tomato_Septoria_leaf_spot,Tomato Septoria leaf spot,Tomato,Diseased,1239
+train,Tomato_Spider_mites_Two_spotted_spider_mite,Tomato Spider Mites,Tomato,Diseased,1173
+validation,Pepper__bell___Bacterial_spot,Pepper Bacterial spot,Pepper,Diseased,149
+validation,Pepper__bell___healthy,Pepper healthy,Pepper,Healthy,221
+validation,Potato___Early_blight,Potato Early blight,Potato,Diseased,150
+validation,Potato___healthy,Potato healthy,Potato,Healthy,22
+validation,Potato___Late_blight,Potato Late blight,Potato,Diseased,150
+validation,Tomato__Target_Spot,Tomato Target Spot,Tomato,Diseased,210
+validation,Tomato__Tomato_mosaic_virus,Tomato Mosaic Virus,Tomato,Diseased,55
+validation,Tomato__Tomato_YellowLeaf__Curl_Virus,Tomato YellowLeaf Curl,Tomato,Diseased,481
+validation,Tomato_Bacterial_spot,Tomato Bacterial spot,Tomato,Diseased,319
+validation,Tomato_Early_blight,Tomato Early blight,Tomato,Diseased,150
+validation,Tomato_healthy,Tomato healthy,Tomato,Healthy,238
+validation,Tomato_Late_blight,Tomato Late blight,Tomato,Diseased,286
+validation,Tomato_Leaf_Mold,Tomato Leaf Mold,Tomato,Diseased,142
+validation,Tomato_Septoria_leaf_spot,Tomato Septoria leaf spot,Tomato,Diseased,265
+validation,Tomato_Spider_mites_Two_spotted_spider_mite,Tomato Spider Mites,Tomato,Diseased,251
+test,Pepper__bell___Bacterial_spot,Pepper Bacterial spot,Pepper,Diseased,151
+test,Pepper__bell___healthy,Pepper healthy,Pepper,Healthy,223
+test,Potato___Early_blight,Potato Early blight,Potato,Diseased,150
+test,Potato___healthy,Potato healthy,Potato,Healthy,24
+test,Potato___Late_blight,Potato Late blight,Potato,Diseased,150
+test,Tomato__Target_Spot,Tomato Target Spot,Tomato,Diseased,212
+test,Tomato__Tomato_mosaic_virus,Tomato Mosaic Virus,Tomato,Diseased,57
+test,Tomato__Tomato_YellowLeaf__Curl_Virus,Tomato YellowLeaf Curl,Tomato,Diseased,482
+test,Tomato_Bacterial_spot,Tomato Bacterial spot,Tomato,Diseased,320
+test,Tomato_Early_blight,Tomato Early blight,Tomato,Diseased,150
+test,Tomato_healthy,Tomato healthy,Tomato,Healthy,240
+test,Tomato_Late_blight,Tomato Late blight,Tomato,Diseased,287
+test,Tomato_Leaf_Mold,Tomato Leaf Mold,Tomato,Diseased,144
+test,Tomato_Septoria_leaf_spot,Tomato Septoria leaf spot,Tomato,Diseased,267
+test,Tomato_Spider_mites_Two_spotted_spider_mite,Tomato Spider Mites,Tomato,Diseased,252

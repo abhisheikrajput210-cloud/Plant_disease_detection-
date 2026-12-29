@@ -1,0 +1,11 @@
+Total Images:        20,638
+Total Classes:       15
+Largest Class:       Tomato YellowLeaf Curl (3,208 images)
+Smallest Class:      Potato healthy (152 images)
+Imbalance Ratio:     21.11x
+Sampled for Pixels:  900 images (60/class from train)
+Sampled Resolutions: {'256x256': 900}
+Color Modes:         {'RGB': 900}
+File Extensions:     {'.jpg': 900}
+Corrupted Sampled:   0
+PCA Variance (2D):   61.65% (37.62% + 24.03%)

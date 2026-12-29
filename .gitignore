@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets (too large for GitHub)
+dataset/
+raw_dataset/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local agent/IDE files
+.github/
+.vscode/
+.DS_Store
+Thumbs.db
