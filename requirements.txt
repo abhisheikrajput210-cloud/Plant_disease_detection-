@@ -1,5 +1,6 @@
-streamlit
-tensorflow
+streamlit==1.69.0
+tensorflow==2.22.1
+keras==3.16.0
 pillow
-numpy
+numpy==2.1.3
 opencv-python-headless
